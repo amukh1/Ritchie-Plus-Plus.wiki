@@ -17,3 +17,16 @@ $ cd Ritchie-Plus-Plus
 $ g++ *.cpp -o rpp
 $ sudo cp ./rpp /usr/bin
 ```
+
+## Basic Usage
+
+Basic Example Program:
+```
+import "stdio"; /* For println, print functions */
+import "stdlib"; /* For exit function */
+
+func main(argc, argv) {
+   println("Hello World!", 12);
+   return 0;
+};
+```
