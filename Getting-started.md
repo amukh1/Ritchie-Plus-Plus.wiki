@@ -22,7 +22,7 @@ $ sudo cp ./rpp /usr/bin
 
 Basic Example Program:
 [index.rpp]
-```
+```c
 import "stdio"; /* For println, print functions */
 import "stdlib"; /* For exit function */
 
