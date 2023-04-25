@@ -44,7 +44,7 @@ Use an [online assembler](https://www.jdoodle.com/compile-assembler-nasm-online/
 Hello World!
 ```
 
-On Intel Linux (x86_32):
+On Intel Linux (x86_32-64):
 ```
 $ rpp ./index.rpp -o index
 $ nasm -f elf ./index.asm
