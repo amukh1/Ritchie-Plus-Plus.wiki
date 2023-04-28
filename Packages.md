@@ -8,4 +8,24 @@ print("world");
 hello world
 ```
 
+## println
+```
+println("hello");
+println("world");
+```
+```sh
+hello
+world
+```
+
+## printstr
+```
+printstr("hello");
+printstr("world");
+```
+```sh
+hello
+world
+```
+
 # Vector
