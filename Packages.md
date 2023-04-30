@@ -47,7 +47,7 @@ sets value of array at index
 set(vp, index, value);
 ```
 
-# retr
+## retr
 retrieves a value of array at index
 ```
 var valie = retr(vp, index);
