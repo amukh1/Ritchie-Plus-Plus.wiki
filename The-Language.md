@@ -5,3 +5,39 @@ asm("<assembly here>");
 ```x86
 <assembly here>
 ```
+
+# Function definition
+A function named name, with parameters <p1> and <p2>, and <body> as a body:
+```
+func name(<p1>, <p2>) {
+   <body>
+};
+```
+
+# Function call
+Call a function named name, with parameters <p1> and <p2>:
+```
+name(<p1>, <p2>);
+```
+
+# Global Variables
+Global variable named name, with value <value>:
+```
+var name = <value>;
+```
+> :warning: **Global values are "global" because any function in the file scope can access them** to make a variable *truly* global you must export it
+
+# Exports and Imports
+Exports and Imports work on *symbols* (functions, variables, etc..)
+
+```
+import println
+println("hi",2);
+```
+Imports println function, if and only if the core package is linked with the rpp output.
+
+```
+exports
+func main(...) {...};
+```
+Exports main so it can be accessed by other files, similar to println in the example above.
