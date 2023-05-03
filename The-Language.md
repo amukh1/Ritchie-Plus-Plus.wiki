@@ -51,3 +51,16 @@ exports
 func main(...) {...};
 ```
 Exports main so it can be accessed by other files, similar to println in the example above.
+
+# Pointers and References
+
+To make a pointer (ap) to another variable (a):
+```
+var& ap = a;
+```
+
+To deference a pointer (ap) pointing to another variable (a), in (b):
+```
+var* b = ap;
+// b == a
+``` 
