@@ -14,6 +14,16 @@ func name(<p1>, <p2>) {
 };
 ```
 
+# General scope
+Rpp programs start in the *main* function.
+The main function takes two parameters: argc, and argv.
+argc is the number of command line arguments, and argv is a vector containing them.
+```
+func main(argc, argv) {
+    <RPP code>
+};
+```
+
 # Function call
 Call a function named name, with parameters <p1> and <p2>:
 ```
